@@ -85,8 +85,8 @@ const Company = styled.div`
 
 const Duration = styled.div`
     font-size: 12px;
-    font-weight: 400px
-    color: ${({ theme }) => theme.text_secondary + 80};
+    font-weight: 400px;
+    color: ${({ theme }) => theme.text_secondary + 99 };
     @media (max-width: 768px){
         font-size: 10px;
     }
@@ -119,7 +119,7 @@ const ItemWrapper = styled.div`
 const Skill = styled.div`
     font-size: 15px;
     font-weight: 400;
-    color: ${({ theme }) => theme.text_primary + 99};
+    color: ${({ theme }) => theme.primary };
     @media (max-width: 768px) {
         font-size: 12px;
     }

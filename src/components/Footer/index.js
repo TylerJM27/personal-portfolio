@@ -134,7 +134,7 @@ const Footer = () => {
                 <Nav>
                     <NavLink href="#about">About</NavLink>
                     <NavLink href="#skills">Skills</NavLink>
-                    {/* <NavLink href="#experience">Experience</NavLink> */}
+                    <NavLink href="#experience">Experience</NavLink>
                     <NavLink href="#projects">Projects</NavLink>
                     <NavLink href="#education">Education</NavLink>
                 </Nav>
@@ -153,7 +153,7 @@ const Footer = () => {
                     See Code on Github
                 </WebsiteButton> */}
                 <Copyright>
-                    &copy; 2025 Tyler Miller. All rights reserved.
+                    &copy; 2026 Tyler Miller. All rights reserved.
                 </Copyright>
             </FooterWrapper>
         </FooterContainer>
