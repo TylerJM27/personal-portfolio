@@ -118,9 +118,9 @@ const Span = styled.span`
     }
 `;
 
-const subContainer = styled.div`
-    gap: 0;
-`;
+// const subContainer = styled.div`
+//     gap: 0;
+// `;
 
 const Location = styled.div`
     font-size: 12px;

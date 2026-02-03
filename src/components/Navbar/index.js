@@ -1,4 +1,4 @@
-import { Link as LinkR } from "react-router-dom";
+// import { Link as LinkR } from "react-router-dom";
 import styled from "styled-components";
 import { DiCssdeck } from "react-icons/di";
 import { useState } from "react";
@@ -34,7 +34,7 @@ const NavbarContainer = styled.div`
     max-width: 1200px;
 `;
 
-const NavLogo = styled(LinkR)`
+const NavLogo = styled.a`
     width: 55%;
     padding: 0 6px;
     display: flex;
@@ -162,8 +162,8 @@ const Navbar = () => {
     return (
         <Nav>
             <NavbarContainer>
-                <NavLogo to="/">
-                    <a
+                <NavLogo href="/">
+                    <div
                         style={{
                             display: "flex",
                             alignItems: "center",
@@ -172,8 +172,8 @@ const Navbar = () => {
                             cursor: "pointer",
                         }}
                     >
-                        <DiCssdeck size="3rem" /> <Span>TJM</Span>
-                    </a>
+                        <DiCssdeck size="3rem"/> <Span>TJM</Span>
+                    </div>
                 </NavLogo>
                 <MobileIcon>
                     <FaBars
