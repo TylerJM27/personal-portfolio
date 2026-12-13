@@ -32,6 +32,7 @@ import php from "./icons/PHP.svg";
 import jest from "./icons/Jest.svg";
 import vite from "./icons/Vite.js.svg";
 import vibesMeet from "../images/VibesMeet.png"; 
+import lilyValentine from "../images/LilyValentine.png";
 
 export const Bio = {
     name: "Tyler J. Miller",
@@ -249,20 +250,57 @@ export const skills = [
 export const experiences = [
     {
         id: 0,
-        img: beyondTheScript,
-        role: "Full Stack Developer",
-        company: "Beyond The Script",
-        date: "July 2025 - Present",
-        desc: "Designed and developed a responsive portfolio website for a local artist, translating Figma based designs into a polished React and Next.js interface focused on visual storytelling and usability.",
+        img: lilyValentine,
+        role: "Freelance Web Developer",
+        company: "Lily Valentine",
+        date: "Oct 2026 - Nov 2026",
+        desc: "Designed and developed a responsive portfolio website for a comedian, writer, and performer, turning a hand-drawn homepage sketch into an animated, accessible React and TypeScript site.",
         skills: [
             "React",
-            "Redux",
-            "Next JS",
+            "TypeScript",
+            "Vite",
+            "Tailwind CSS",
             "React Router",
+            "Git",
+            "GitHub",
+            "Vercel",
+        ],
+    },
+    {
+        id: 1,
+        img: vibesMeet,
+        role: "React Native Software Engineer Intern",
+        company: "Vibes Meet LLC",
+        date: "Aug 2025 - Dec 2025",
+        desc: "Built and improved production React Native features including messaging, in app tipping, and moderation workflows using TypeScript, Expo, and Git while collaborating across product and design teams.",
+        skills: [
+            "React Native",
+            "TypeScript",
+            "Expo",
+            "Git",
+            "GitHub",
+            "Jira",
+            "Confluence",
+            "Figma",
+            "Slack"
+        ],
+        // doc: "https://firebasestorage.googleapis.com/v0/b/buckoid-917cf.appspot.com/o/Screenshot%20from%202023-05-28%2023-20-46.png?alt=media&token=5570f995-e8f4-4f12-bb2f-73bcf4b20730",
+    },
+    {
+        id: 2,
+        img: beyondTheScript,
+        role: "Freelance Web Developer",
+        company: "Beyond The Script",
+        date: "July 2025 - October 2025",
+        desc: "Designed and developed a responsive portfolio website for a local artist, translating Figma based designs into a polished React and Tailwind CSS interface focused on visual storytelling and usability.",
+        skills: [
+            "React",
             "JavaScript",
             "HTML",
             "CSS",
-            "Reactstrap",
+            "Tailwind CSS",
+            "Motion",
+            "React Router",
             "Git",
             "GitHub",
             "Figma",
@@ -270,26 +308,6 @@ export const experiences = [
         ],
         // doc: "https://beyond-the-script.vercel.app/",
     },
-        {
-            id: 0,
-            img: vibesMeet,
-            role: "React Native Software Engineer Intern",
-            company: "Vibes Meet LLC",
-            date: "Aug 2025 - Dec 2025",
-            desc: "Built and improved production React Native features including messaging, in app tipping, and moderation workflows using TypeScript, Expo, and Git while collaborating across product and design teams.",
-            skills: [
-                "React Native",
-                "TypeScript",
-                "Expo",
-                "Git",
-                "GitHub",
-                "Jira",
-                "Confluence",
-                "Figma",
-                "Slack"
-            ],
-            // doc: "https://firebasestorage.googleapis.com/v0/b/buckoid-917cf.appspot.com/o/Screenshot%20from%202023-05-28%2023-20-46.png?alt=media&token=5570f995-e8f4-4f12-bb2f-73bcf4b20730",
-        }
         // {
         //     id: 1,
         //     img: "https://firebasestorage.googleapis.com/v0/b/flexi-coding.appspot.com/o/flipr.jpeg?alt=media&token=1d72532a-45eb-4c1a-a81a-c9bed9fec543",
@@ -391,26 +409,44 @@ export const education = [
 export const projects = [
     {
         id: 0,
-        title: "Beyond The Script",
-        date: "Feb 2025 - Present",
+        title: "Lily Valentine - Comedy & Performance Portfolio",
+        date: "Oct 2026 - Nov 2026",
         description:
-            "A dynamic and immersive portfolio showcasing the artistic journey of a multifaceted creator in acting, directing, writing, and teaching. This website serves as a central hub for their work, featuring a mission statement, a curated collection of past performances and projects, and insights into current endeavors with direct links. Visitors can explore an in-depth about page, access a professional CV, and easily connect through the contact page. Designed for seamless navigation, this platform reflects the artist’s evolving vision and dedication to storytelling across multiple mediums.",
-        image: beyondTheScript,
+            "A playful, hand-drawn portfolio built as a freelance project for Lily Valentine, a Chicago-based comedian, writer, and performer. Visitors can flip through a writing packet in a scroll-driven flipbook, watch performance clips, browse production photos and graphic design work, see current shows, and get in touch through a contact form. Built to be responsive and keyboard accessible, with support for reduced-motion settings.",
+        image: lilyValentine,
         tags: [
             "React",
-            "Redux",
-            "Next JS",
+            "TypeScript",
+            "Vite",
+            "Tailwind CSS",
             "React Router",
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Reactstrap",
             "Git",
             "GitHub",
             "Vercel",
         ],
         category: "web app",
-        github: "https://github.com/TylerJM27/ArtistPortfolioSite.git",
+        github: "https://github.com/TylerJM27/valentine-portfolio",
+        webapp: "https://lily-valentine-portfolio.vercel.app/",
+    },
+    {
+        id: 1,
+        title: "Beyond The Script",
+        date: "July 2025 - October 2025",
+        description:
+            "A cinematic portfolio built as a freelance project for a Portland theatre artist who acts, writes, and directs. A custom animated velvet curtain closes and opens between pages. Visitors can filter work by discipline, preview each piece, and open production pages with photo and video galleries, plus an about page, resume, and contact form.",
+        image: beyondTheScript,
+        tags: [
+            "React",
+            "JavaScript",
+            "Tailwind CSS",
+            "Motion",
+            "React Router",
+            "Git",
+            "GitHub",
+            "Vercel",
+        ],
+        category: "web app",
+        github: "https://github.com/TylerJM27/beyond-the-script-",
         webapp: "https://beyond-the-script.vercel.app/",
         // member: [
         //     {
@@ -430,7 +466,28 @@ export const projects = [
         // ],
     },
     {
-        id: 1,
+        id: 2,
+        title: "Scry & Survive - A Magic The Gathering life counter",
+        date: "April 2025 - Present",
+        description:
+            "Scry & Survive is a sleek and intuitive app designed to keep track of player life totals, poison counters, and commander damage during your games. Featuring a built-in Commander Search powered by the Scryfall API, it lets you easily find and assign commanders to players, enhancing gameplay with dynamic tracking and colorful UI. Perfect for multiplayer Commander matches, this app helps you focus on strategy — not math. I'm now rebuilding it as an iOS and Android app with React Native and Expo.",
+        image: scrySurvive,
+        tags: [
+            "React",
+            "JavaScript",
+            "HTML",
+            "TailwindCSS",
+            "Git",
+            "GitHub",
+            "Vercel",
+        ],
+        category: ["web app", "mobile app"],
+        status: "Mobile app in development",
+        github: "https://github.com/TylerJM27/mtg-life-counter.git",
+        webapp: "https://mtg-life-counter-tawny.vercel.app/",
+    },
+    {
+        id: 3,
         title: "CampCritic - Your Guide to the Best Campsites",
         date: "Oct 2024 - Nov 2024",
         description:
@@ -455,7 +512,7 @@ export const projects = [
         webapp: "https://react-deploy-test-443305.web.app/",
     },
     {
-        id: 2,
+        id: 4,
         title: "CampCritic Mobile",
         date: "Oct 2022 - Present",
         description:
@@ -474,26 +531,6 @@ export const projects = [
         category: "mobile app",
         github: "https://github.com/TylerJM27/ReactNativeNucampsite.git",
         webapp: "",
-    },
-    {
-        id: 1,
-        title: "Scry & Survive - A Magic The Gathering life counter",
-        date: "April 2025 - June 2025",
-        description:
-            "Scry & Survive is a sleek and intuitive app designed to keep track of player life totals, poison counters, and commander damage during your games. Featuring a built-in Commander Search powered by the Scryfall API, it lets you easily find and assign commanders to players, enhancing gameplay with dynamic tracking and colorful UI. Perfect for multiplayer Commander matches, this app helps you focus on strategy — not math.",
-        image: scrySurvive,
-        tags: [
-            "React",
-            "JavaScript",
-            "HTML",
-            "TailwindCSS",
-            "Git",
-            "GitHub",
-            "Vercel",
-        ],
-        category: "web app",
-        github: "https://github.com/TylerJM27/mtg-life-counter.git",
-        webapp: "https://mtg-life-counter-tawny.vercel.app/",
     },
 ];
 

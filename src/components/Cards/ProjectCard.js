@@ -56,6 +56,17 @@ const Details = styled.div`
     padding: 0px 2px;
 `;
 
+const Status = styled.span`
+    align-self: flex-start;
+    font-size: 12px;
+    font-weight: 500;
+    color: ${({ theme }) => theme.primary};
+    border: 1px solid ${({ theme }) => theme.primary};
+    padding: 2px 8px;
+    border-radius: 10px;
+    margin-bottom: 6px;
+`;
+
 const Title = styled.div`
     font-size: 20px;
     font-weight: 600;
@@ -184,6 +195,7 @@ const ProjectCard = ({ project }) => {
                 ))}
             </Tags>
             <Details>
+                {project.status && <Status>{project.status}</Status>}
                 <Title>{project.title}</Title>
                 <Date>{project.date}</Date>
                 <Description>{project.description}</Description>

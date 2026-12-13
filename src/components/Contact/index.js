@@ -1,6 +1,6 @@
 import styled from "styled-components";
-import { useRef } from "react";
-import emailjs from "@emailjs/browser";
+import { useRef, useState } from "react";
+import { submitContact } from "../../utils/submitContact";
 
 const Container = styled.div`
     display: flex;
@@ -129,15 +129,19 @@ const ContactButton = styled.input`
     color: ${({ theme }) => theme.text_primary};
     font-size: 18px;
     font-weight: 600;
+    &:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+    }
 `;
 
-const Contact = ({ setOpen, setInvalid, setEmail }) => {
-    const publicEmailKey = process.env.REACT_APP_EMAILJS_PUBLIC_KEY;
-
+const Contact = ({ setOpen, setInvalid, setEmail, setFailed }) => {
     const form = useRef();
+    const [sending, setSending] = useState(false);
 
-    const handleSubmit = (e) => {
+    const handleSubmit = async (e) => {
         e.preventDefault();
+        if (sending) return;
 
         const email = form.current.from_email.value.trim();
         const name = form.current.from_name.value.trim();
@@ -154,23 +158,24 @@ const Contact = ({ setOpen, setInvalid, setEmail }) => {
             return;
         }
 
-        console.log(publicEmailKey);
-        emailjs
-            .sendForm(
-                "service_037gppw",
-                "template_kdrfsrj",
-                form.current,
-                publicEmailKey
-            )
-            .then(
-                (result) => {
-                    setOpen(true);
-                    form.current.reset();
-                },
-                (err) => {
-                    console.log(err.text);
-                }
-            );
+        setSending(true);
+        setFailed(false);
+        const sent = await submitContact({
+            name,
+            email,
+            subject,
+            message,
+            botcheck: form.current.botcheck.checked,
+        });
+        setSending(false);
+
+        if (sent) {
+            setOpen(true);
+            form.current.reset();
+        } else {
+            // Keep what they typed so they can try again.
+            setFailed(true);
+        }
     };
 
     return (
@@ -191,7 +196,21 @@ const Contact = ({ setOpen, setInvalid, setEmail }) => {
                         rows="4"
                         name="message"
                     />
-                    <ContactButton type="submit" value="Send" />
+                    {/* Spam trap: people never see this, but bots tick it and
+                        Web3Forms rejects the message. */}
+                    <input
+                        type="checkbox"
+                        name="botcheck"
+                        tabIndex={-1}
+                        autoComplete="off"
+                        aria-hidden="true"
+                        style={{ display: "none" }}
+                    />
+                    <ContactButton
+                        type="submit"
+                        value={sending ? "Sending..." : "Send"}
+                        disabled={sending}
+                    />
                 </ContactForm>
             </Wrapper>
         </Container>

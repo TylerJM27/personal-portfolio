@@ -47,6 +47,7 @@ function App() {
     const [open, setOpen] = useState(false);
     const [invalid, setInvalid] = useState(false);
     const [email, setEmail] = useState(false);
+    const [failed, setFailed] = useState(false);
 
     return (
         <ThemeProvider theme={darkTheme}>
@@ -68,6 +69,7 @@ function App() {
                         setOpen={setOpen}
                         setInvalid={setInvalid}
                         setEmail={setEmail}
+                        setFailed={setFailed}
                     />
                     <Footer />
                 </Body>
@@ -82,7 +84,7 @@ function App() {
                         variant="filled"
                         sx={{ width: "100%" }}
                     >
-                        Email sent succesfully! 🚀
+                        Email sent successfully! 🚀
                     </Alert>
                 </SnackbarContainer>
                 <SnackbarContainer
@@ -111,6 +113,21 @@ function App() {
                         sx={{ width: "100%" }}
                     >
                         Please enter a valid email.
+                    </Alert>
+                </SnackbarContainer>
+                <SnackbarContainer
+                    open={failed}
+                    autoHideDuration={10000}
+                    onClose={() => setFailed(false)}
+                >
+                    <Alert
+                        onClose={() => setFailed(false)}
+                        severity="error"
+                        variant="filled"
+                        sx={{ width: "100%" }}
+                    >
+                        Your message couldn't be sent. Please try again, or
+                        message me on LinkedIn.
                     </Alert>
                 </SnackbarContainer>
             </Router>

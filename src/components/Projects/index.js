@@ -159,7 +159,7 @@ const Projects = () => {
                             <ProjectCard project={project} />
                         ))}
                     {projects
-                        .filter((item) => item.category === toggle)
+                        .filter((item) => [].concat(item.category).includes(toggle))
                         .map((project) => (
                             <ProjectCard project={project} />
                         ))}
