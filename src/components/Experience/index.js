@@ -72,7 +72,7 @@ const Experience = () => {
         <Container id="experience">
             <Wrapper>
                 <Title>Experience</Title>
-                <Desc>Here are some of my projects</Desc>
+                <Desc>My internship and freelance work</Desc>
                 <TimelineSection>
                     <Timeline>
                         {experiences.map((experience, index) => (

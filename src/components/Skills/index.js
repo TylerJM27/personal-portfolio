@@ -127,8 +127,7 @@ const Skills = () => {
             <Wrapper>
                 <Title>Skills</Title>
                 <Desc>
-                    Here are some of my skills which I have been developing for
-                    the past 2 years.
+                    The tools I use to build web and mobile apps.
                 </Desc>
                 <SkillsContainer>
                     {skills.map((item) => (
@@ -137,7 +136,7 @@ const Skills = () => {
                             <SkillList>
                                 {item.skills.map((skill) => (
                                     <SkillItem>
-                                        <SkillImage src={skill.image} />
+                                        <SkillImage src={skill.image} alt="" />
                                         {skill.name}
                                     </SkillItem>
                                 ))}

@@ -19,6 +19,10 @@ const Card = styled.div`
         filter: brightness(1.1);
         height: auto;
     }
+    /* No hover on touch screens, so show the whole card. */
+    @media (hover: none) {
+        height: auto;
+    }
 `;
 
 const Image = styled.img`
@@ -103,7 +107,10 @@ const Description = styled.div`
     ${Card}:hover & {
         max-height: 500px;
         opacity: 1;
-        overflow: visable;
+        overflow: visible;
+    }
+    @media (hover: none) {
+        max-height: none;
     }
 `;
 
@@ -176,7 +183,10 @@ const WebsiteButton = styled.a`
 const ProjectCard = ({ project }) => {
     return (
         <Card>
-            <Image src={project.image} />
+            <Image
+                src={project.image}
+                alt={`Screenshot of ${project.title}`}
+            />
             <WebsiteButtons>
                 {project.github && project.github.trim() !== "" && (
                     <WebsiteButton href={project.github} target="_blank">

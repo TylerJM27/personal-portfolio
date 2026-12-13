@@ -296,7 +296,7 @@ const Hero = () => {
                                 target="_blank"
                                 rel="noopener noreferrer"
                             >
-                                Check Resume
+                                View Resume
                             </ResumeButton>
                             <ContactButtonContainer>
                                 <ContactLink
@@ -372,7 +372,7 @@ const Hero = () => {
                         </ButtonContainer>
                     </HeroLeftContainer>
                     <HeroRightContainer>
-                        <Image src={HeroImg} alt="Hero" />
+                        <Image src={HeroImg} alt={Bio.name} />
                     </HeroRightContainer>
                 </HeroInnerContainer>
             </HeroContainer>

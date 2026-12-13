@@ -133,19 +133,25 @@ const Footer = () => {
                 <Logo>Tyler J. Miller</Logo>
                 <Nav>
                     <NavLink href="#about">About</NavLink>
-                    <NavLink href="#skills">Skills</NavLink>
                     <NavLink href="#experience">Experience</NavLink>
                     <NavLink href="#projects">Projects</NavLink>
+                    <NavLink href="#skills">Skills</NavLink>
                     <NavLink href="#education">Education</NavLink>
+                    <NavLink href="#contact">Contact</NavLink>
                 </Nav>
                 <SocialMediaIcons>
                     <SocialMediaIcon
                         href={Bio.linkedin || "#"}
                         target="display"
+                        aria-label="LinkedIn"
                     >
                         <LinkedInIcon />
                     </SocialMediaIcon>
-                    <SocialMediaIcon href={Bio.github || "#"} target="display">
+                    <SocialMediaIcon
+                        href={Bio.github || "#"}
+                        target="display"
+                        aria-label="GitHub"
+                    >
                         <GitHubIcon />
                     </SocialMediaIcon>
                 </SocialMediaIcons>

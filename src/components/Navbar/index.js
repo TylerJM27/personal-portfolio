@@ -69,6 +69,10 @@ const NavItems = styled.ul`
     gap: 32px;
     list-style: none;
 
+    @media screen and (max-width: 960px) {
+        gap: 16px;
+    }
+
     @media screen and (max-width: 768px) {
         display: none;
     }
@@ -184,16 +188,25 @@ const Navbar = () => {
                 </MobileIcon>
                 <NavItems>
                     <NavLink href="#about">About</NavLink>
-                    <NavLink href="#skills">Skills</NavLink>
                     <NavLink href="#experience">Experience</NavLink>
                     <NavLink href="#projects">Projects</NavLink>
+                    <NavLink href="#skills">Skills</NavLink>
                     <NavLink href="#education">Education</NavLink>
+                    <NavLink href="#contact">Contact</NavLink>
                 </NavItems>
                 <ButtonContainer>
-                    <SocialMediaButton href={Bio.linkedin} target="_blank">
+                    <SocialMediaButton
+                        href={Bio.linkedin}
+                        target="_blank"
+                        aria-label="LinkedIn"
+                    >
                         <LinkedInIcon />
                     </SocialMediaButton>
-                    <SocialMediaButton href={Bio.github} target="_blank">
+                    <SocialMediaButton
+                        href={Bio.github}
+                        target="_blank"
+                        aria-label="GitHub"
+                    >
                         <GitHubIcon />
                     </SocialMediaButton>
                 </ButtonContainer>
@@ -207,14 +220,6 @@ const Navbar = () => {
                         }}
                     >
                         About
-                    </MobileMenuLinks>
-                    <MobileMenuLinks
-                        href="#skills"
-                        onClick={() => {
-                            setOpen(!open);
-                        }}
-                    >
-                        Skills
                     </MobileMenuLinks>
                     <MobileMenuLinks
                         href="#experience"
@@ -233,12 +238,28 @@ const Navbar = () => {
                         Projects
                     </MobileMenuLinks>
                     <MobileMenuLinks
+                        href="#skills"
+                        onClick={() => {
+                            setOpen(!open);
+                        }}
+                    >
+                        Skills
+                    </MobileMenuLinks>
+                    <MobileMenuLinks
                         href="#education"
                         onClick={() => {
                             setOpen(!open);
                         }}
                     >
                         Education
+                    </MobileMenuLinks>
+                    <MobileMenuLinks
+                        href="#contact"
+                        onClick={() => {
+                            setOpen(!open);
+                        }}
+                    >
+                        Contact
                     </MobileMenuLinks>
                     <SocialMediaButton
                         style={{
@@ -262,7 +283,7 @@ const Navbar = () => {
                         href={Bio.github}
                         target="_blank"
                     >
-                        Github Profile
+                        GitHub Profile
                     </SocialMediaButton>
                 </MobileMenu>
             )}

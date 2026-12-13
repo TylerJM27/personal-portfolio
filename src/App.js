@@ -56,12 +56,12 @@ function App() {
                 <Body>
                     <Hero />
                     <Wrapper>
-                        <Skills />
-                    </Wrapper>
-                    <Wrapper>
                         <Experience />
                     </Wrapper>
                     <Projects />
+                    <Wrapper>
+                        <Skills />
+                    </Wrapper>
                     <Wrapper>
                         <Education />
                     </Wrapper>
